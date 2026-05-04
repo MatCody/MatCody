@@ -1,7 +1,7 @@
 ### Hi, I'm Mateus 👋
 
-AI Engineer focused on **Computer Vision**, **MLOps**, and **LLMs applied to industry**.  
-Electrical Engineer (UFPB) and MSc student researching LLMs, Knowledge Graphs, and RAG for industrial energy efficiency.
+AI Engineer focused on **Computer Vision**, **MLOps**, and **LLMs**.  
+Electrical Engineer (UFPB) and MSc student researching LLMs, Knowledge Graphs, and RAG also for industrial energy efficiency.
 
 ---
 
@@ -28,4 +28,4 @@ Electrical Engineer (UFPB) and MSc student researching LLMs, Knowledge Graphs, a
 
 #### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/mateus-sousa-44003026a/) · [Email](mailto:seu-email@exemplo.com)
+[LinkedIn](https://www.linkedin.com/in/mateus-sousa-44003026a/) · [Email](mailto:mateuss4570@gmail.com)
